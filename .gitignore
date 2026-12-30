@@ -1,0 +1,13 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+.vscode/
+deps/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+art/compare/with/
+art/compare/without/
+__pycache__/

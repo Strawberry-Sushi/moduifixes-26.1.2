@@ -1,0 +1,16 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "moduifixes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "TextMixin",
+    "ChiselGuideMixin",
+    "ChiselPageMixin",
+    "StellarisScreenMixin",
+    "StellarisSyncMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
