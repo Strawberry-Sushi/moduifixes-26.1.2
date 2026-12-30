@@ -15,18 +15,19 @@ Mod UI Fixes is a small client-side mod for NeoForge modpacks. Several mods draw
 ### Minecraft 1.21.1
 
 **McJtyLib mods (RFTools, XNet and others)**
-* GUI labels, buttons, window tooltips, item tooltip lines and the "Press F1 for help" line can be translated.
-* Item icons in filter tooltips no longer overlap the text.
+* GUI labels, buttons, toggle buttons, window tooltips and item tooltip lines can be translated. Each piece of text is looked up as a `moduifixes.mcjty.<original text>` key.
+* The "\<Press F1 for help>" line in item tooltips can be translated.
+* Item icons in filter tooltips no longer overlap the tooltip text, and the empty space left at the bottom of those tooltips is removed.
 
 **Custom Machinery**
-* JEI requirement ranges ("Greater than 450.0", "Between 1 and 5") can be translated.
-* Structure lists show which mod each block comes from, for example `Casing (Mekanism)`.
+* Requirement ranges in JEI, such as a recipe's temperature ("Greater than 450.0", "Between 1 and 5", "Any"), can be translated through `moduifixes.custommachinery.range.*` keys.
+* Blocks in a machine's structure list show the mod that adds them, for example `Casing (Mekanism)`, so blocks with the same name can be told apart.
 
 **Refined Types**
-* Resource type names such as Soul and Source can be translated.
+* Resource type names such as Soul and Source now use Refined Types' own translation keys, in JEI and in storage screens. Types without a key, such as FE, keep their original name.
 
 **Mekanism + JEI**
-* Fluid and chemical gauges respond to clicks again: left-click for recipes, right-click for uses.
+* Fluid and chemical gauges in Mekanism's JEI recipes respond to clicks again. Left-click shows recipes and right-click shows uses, like any other JEI ingredient. Before, only the R and U keys worked on gauges.
 
 ### Minecraft 26.1.2 (made for FTB Evolution 2)
 
@@ -84,18 +85,19 @@ Mod UI Fixes는 NeoForge 모드팩용 작은 클라이언트 전용 모드입니
 ### 마인크래프트 1.21.1
 
 **McJtyLib 기반 모드 (RFTools, XNet 등)**
-* GUI 라벨, 버튼, 창 툴팁, 아이템 툴팁 줄, "Press F1 for help" 줄을 번역할 수 있습니다.
-* 필터 툴팁에서 아이템 아이콘이 글자와 겹치지 않습니다.
+* GUI 라벨, 버튼, 토글 버튼, 창 툴팁, 아이템 툴팁 줄을 번역할 수 있습니다. 각 문구는 `moduifixes.mcjty.<원문>` 키로 찾습니다.
+* 아이템 툴팁의 "\<Press F1 for help>" 줄을 번역할 수 있습니다.
+* 필터 툴팁에서 아이템 아이콘이 글자 위에 겹치지 않고, 툴팁 아래쪽에 생기던 빈칸도 없어집니다.
 
 **Custom Machinery**
-* JEI의 조건 범위("Greater than 450.0", "Between 1 and 5")를 번역할 수 있습니다.
-* 구조물 목록에 블록을 추가한 모드 이름이 함께 나옵니다(예: `Casing (Mekanism)`).
+* JEI에 나오는 레시피 조건 범위(예: 온도 "Greater than 450.0", "Between 1 and 5", "Any")를 `moduifixes.custommachinery.range.*` 키로 번역할 수 있습니다.
+* 기계의 구조물 목록에 블록마다 그 블록을 추가한 모드 이름이 함께 나옵니다(예: `Casing (Mekanism)`). 이름이 같은 블록도 구별할 수 있습니다.
 
 **Refined Types**
-* Soul, Source 같은 자원 종류 이름을 번역할 수 있습니다.
+* Soul, Source 같은 자원 종류 이름이 JEI와 저장 장치 화면에서 Refined Types의 번역 키를 사용합니다. FE처럼 키가 없는 종류는 원래 이름이 그대로 나옵니다.
 
 **Mekanism + JEI**
-* 유체·화학물질 게이지를 다시 클릭할 수 있습니다. 왼쪽 클릭은 레시피, 오른쪽 클릭은 용도입니다.
+* Mekanism JEI 레시피의 유체·화학물질 게이지를 다시 클릭할 수 있습니다. 다른 JEI 재료처럼 왼쪽 클릭은 레시피, 오른쪽 클릭은 용도를 보여 줍니다. 전에는 게이지에서 R, U 키만 통했습니다.
 
 ### 마인크래프트 26.1.2 (FTB Evolution 2 기준)
 
