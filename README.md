@@ -82,6 +82,28 @@ Copyright (c) 2026 StrawberrySushi_
 
 [LGPL-3.0-only](https://www.gnu.org/licenses/lgpl-3.0.html). You may include this mod in any modpack. If you distribute a modified version, you must publish its source under the same license.
 
+## Screenshots
+
+Left: without the mod. Right: with Mod UI Fixes 1.0.0. The game language is Korean in both.
+
+### Anima: Soul Infusion in JEI and the Priest Rod tooltip
+![Anima: Soul Infusion in JEI and the Priest Rod tooltip](art/compare/side/01_anima.png)
+
+### Nodeworks: Network Wrench tooltip
+![Nodeworks: Network Wrench tooltip](art/compare/side/02_nodeworks.png)
+
+### Architectural Building Wand: radial menu
+![Architectural Building Wand: radial menu](art/compare/side/03_building_wand.png)
+
+### Neo Vitae: Ritual Designer tooltip
+![Neo Vitae: Ritual Designer tooltip](art/compare/side/04_neovitae.png)
+
+### Stellaris: planet information
+![Stellaris: planet information](art/compare/side/05_stellaris.png)
+
+### Chisel: builder's handbook
+![Chisel: builder's handbook](art/compare/side/06_chisel.png)
+
 ## Building
 
 Run `./gradlew build` (on Windows, `gradlew.bat build`) with JDK 25. The jar is written to `build/libs/moduifixes-<version>-neoforge-26.1.2.jar`.
@@ -95,6 +117,8 @@ When a target mod updates, run these from the repository root with the pack's `m
 ---
 
 ## 한국어
+
+[전후 비교 스크린샷](#screenshots)
 
 Mod UI Fixes는 NeoForge 26.1.2 모드팩용 작은 모드입니다. **FTB Evolution 2**를 위해 만들었지만, 대상 모드를 쓰는 26.1.2 팩이면 어디서든 적용됩니다.
 
